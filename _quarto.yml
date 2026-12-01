@@ -4,7 +4,7 @@ project:
   
 website:
   title: "Quinten Robinson"
-  description: "Quinten Robinson, I am a Statistics Major."  
+  description: "Quinten Robinson, I am a Statistics Major. This is a collection of all the works I have done in my undergrad that were major specific."  
   navbar:
     left:
       - href: index.qmd
