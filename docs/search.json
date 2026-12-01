@@ -1,16 +1,51 @@
 [
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "2024 Snap Convergence Project",
+    "section": "",
+    "text": "2024 Snap Convergence Research Project\nSponsored by the Chico STEM Connections Collaborative or (CSC^2). I was able to participate in research in data communication and presentation skills. I worked alongside the Center for Healthy Communities or (CHC).\nCHC is the office at Chico state that manages the EBT benefits, a Farmers Market program, and food out reach services. In 2022 they conducted a survey with a number of California schools in partnership with a coresearcher at University of California Los Angeles. They wanted to know more information as to why people who were eligible for EBT were not accessing this resource.\nMy job was to make a website pages that were presentable to others so that they can continue to get funding for research such as this one. Then at the end of this research I had to give a ten minute lecture as to what I learned as a requirement from CSC^2.\nThe pages I was credited with building were the Demographics page and Self Actions Page. Which will be displayed below. I learned how to produce legible graphics, descriptions with R code outputs, and how to make appealing graphics as well.\nFirst part of that research was on boarding, how to work with quarto websites, and training. Since this data involved humans I had to get a HIPPA certificate. I also had to get CITI certificate as well. That alone took a week for all the requirements to be met."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Project-Portfolio",
+    "title": "Quinten Andrew Robinson",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Statistics: specifically applied statistics\nMath Communication: Very interested in how we talk about and convey to others about mathematics.\nMath Education: I am very passionate about how mathematics is taught in public schools especially.\nR Studio: My favorite thing in my undergrad was learning Rstudio and R as a whole."
+  },
+  {
+    "objectID": "index.html#key-research-interests",
+    "href": "index.html#key-research-interests",
+    "title": "Quinten Andrew Robinson",
+    "section": "",
+    "text": "Statistics: specifically applied statistics\nMath Communication: Very interested in how we talk about and convey to others about mathematics.\nMath Education: I am very passionate about how mathematics is taught in public schools especially.\nR Studio: My favorite thing in my undergrad was learning Rstudio and R as a whole."
+  },
+  {
+    "objectID": "index.html#favorite-classes",
+    "href": "index.html#favorite-classes",
+    "title": "Quinten Andrew Robinson",
+    "section": "Favorite Classes",
+    "text": "Favorite Classes\n\nReal Analysis\nApplied Stats 1 and 2\nIntro to Data Science"
+  },
+  {
+    "objectID": "index.html#personal-life",
+    "href": "index.html#personal-life",
+    "title": "Quinten Andrew Robinson",
+    "section": "Personal life",
+    "text": "Personal life\nI live in Chico California currently. I was born in Riverside California. I moved up because I wanted to get the college experience. I also fell in love with the campus as soon as I laid eyes on the campus all the way back in 2019.\nI chose Math initially because it was my natural affinity. Something in my brain chemistry made the numbers click. I now stay in math because having seen it all put together the intricacies and quirks are super interesting. Moving forward I would love to develop better bridges between students and Mathematics as a whole.\nI am a huge fighting game fan. I play Skullgirls 2nd Encore competitively. I am also a huge magic fan. I have been playing for 12 years running now and I have slowed but never stopped. In my free time I am probably doing one of those two things religiously."
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "My name is Quinten Robinson and this is a history of all the things I have done or are doing. In my professional Journey.\nI was born in southern California April 3rd, 2001. I am 25 years old. I graduated from high school in 2020 during the pandemic. I applied to and was accepted by Chico State already knowing exactly what I wanted to do being math. So this is a catalog of all the fun and amazing opportunities that I have had at Chico State."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Applied Stats 1",
+    "section": "",
+    "text": "This was a semester long project where the goal was to take a pre existing data set and turn it into a poster. We spent two weeks picking out our data sets for this project. My project partner and I chose caterpillar ecology as our data set.\nThe first month of the project was cleaning and reviewing the literature behind the research they conducted to collect the data. I wanted to know if the treatment they used actually impacted the caterpillar size whether it was negative or positive. Below is some code that I used to accomplish that task.\nThe second month was using the data to test our hypothesis first bivariately then multivariately. Not only did I check to see if the nylon bag treatment was effective. I was also curious if the genus of the tree was effecting the caterpillars survivability as well. The code below is how I was able to look into this.\nThe final month we were taking our findings and turning it into presentables. This was done through R and google slides to one get the data into a presentable form so that we can share our findings with the other students in the class. We spent our final time slot to present the info to the others in an open share presentation format."
   }
 ]
