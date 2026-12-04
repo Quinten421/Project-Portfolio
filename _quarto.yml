@@ -13,7 +13,7 @@ website:
         text: About
       - href: research.qmd
         text: Research
-      - href: project.qmd
+      - href: projects.qmd
         text: Project
 
 format:
