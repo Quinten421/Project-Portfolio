@@ -3,20 +3,19 @@ title: "Quinten Andrew Robinson"
 ---
 
 ## Key research interests
-  - Statistics: specifically applied statistics
-  - Math Communication: Very interested in how we talk about and convey to others about mathematics.
-  - Math Education: I am very passionate about how mathematics is taught in public schools especially.
-  - R Studio: My favorite thing in my undergrad was learning Rstudio and R as a whole.
+  - Statistics: I am specifically interested in applied statistics. It is in all students' benefit to learn statistics, because it is the study of data and probability, which all researchers will need to illustrate facts about the world. I would like to open this door by pursuing a career as a statistics professor so that I can get more people excited to learn statistics.
+  - Math Communication: I am very interested in how we talk about and convey mathematics to others. I am excited in explaining to people the interdisciplinary skills statistics offers and the beauty of being able to take data and explain it to people in a digestable format. I want others to get excited about math and how to apply it to their research interests.
+  - Math Education: I am very passionate about how mathematics and statstics are taught at the college level. I feel that the math professor on average has two jobs: to communicate the material to the student and to provide examples that keep the student engaged. I believe we fail at one or both of these areas, and I am interested in changing that by providing alternative definitions and content for math concepts that are relevant to college students. I want to learn how to create material that keeps students engaged in the classroom and that reconnects the material learned to examples and problems they will encounter in their undergraduate coursework.
   
 ## Favorite Classes
   - Real Analysis
-  - Applied Stats 1 and 2
+  - Applied Statstics 1 and 2
   - Intro to Data Science
 
 ## Personal life
 
-I live in Chico California currently. I was born in Riverside California. I moved up because I wanted to get the college experience. I also fell in love with the campus as soon as I laid eyes on the campus all the way back in 2019.
+I live in Chico, California, but I was born in Riverside, California. I moved up north because I wanted to get the college experience away from home. I also fell in love with the Chico State campus as soon as I laid eyes on it, all the way back in 2019 because of the small town atmosphere and the beautiful brick laid buildings Chico State is known for.
 
-I chose Math initially because it was my natural affinity. Something in my brain chemistry made the numbers click. I now stay in math because having seen it all put together the intricacies and quirks are super interesting. Moving forward I would love to develop better bridges between students and Mathematics as a whole.
+I chose math initially because I had a natural affinity for it. Something in my brain chemistry made the numbers click. I am now passionate about math because as I reflect upon the things I have learned, I realise that I love interacting with other people excited about mathematics, math's intricacies, and its quirks. Moving forward I would love to develop better bridges that connect students to mathematics in a more approachable way.
 
-I am a huge fighting game fan. I play Skullgirls 2nd Encore competitively. I am also a huge magic fan. I have been playing for 12 years running now and I have slowed but never stopped. In my free time I am probably doing one of those two things religiously.
+I am a huge fighting game fan. I play Skullgirls 2nd Encore competitively. I am also a huge Magic the Gathering fan. I have been playing for 12 years running now and I have slowed but never stopped. In my free time I am probably doing one of those two things religiously.
