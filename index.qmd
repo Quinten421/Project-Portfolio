@@ -9,9 +9,11 @@ title: "Quinten Andrew Robinson"
   
 ## Favorite Classes
   - Real Analysis
-  - Applied Statstics 1 and 2
+  - Applied Statistics 1 and 2
   - Intro to Data Science
-
+  - Sampling Methods
+  - Statistics theory 1 and 2
+  
 ## Personal life
 
 I live in Chico, California, but I was born in Riverside, California. I moved up north because I wanted to get the college experience away from home. I also fell in love with the Chico State campus as soon as I laid eyes on it, all the way back in 2019 because of the small town atmosphere and the beautiful brick laid buildings Chico State is known for.

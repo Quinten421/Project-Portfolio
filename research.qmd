@@ -3,6 +3,8 @@ title: "2024 Snap Convergence Project"
 ---
 2024 Snap Convergence Research Project
 
+link https://datascienceatchico-snap-convergence.share.connect.posit.cloud/
+
 Sponsored by the Chico STEM Connections Collaborative or (CSC^2). I was able to participate in research in data communication and presentation skills. I worked alongside the Center for Healthy Communities or (CHC).
 
 CHC is the office at Chico state that manages the EBT benefits, a Farmers Market program, and food out reach services. In 2022 they conducted a survey with a number of California schools in partnership with a coresearcher at University of California Los Angeles. They wanted to know more information as to why people who were eligible for EBT were not accessing this resource.
